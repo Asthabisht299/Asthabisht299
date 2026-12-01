@@ -220,8 +220,11 @@ I believe in writing cleaner code, learning through projects, and making technol
 - ⏳ Queue and appointment management
 
 <p align="center">
-  <a href="https://github.com/Asthabisht299/KisanSetu">
+  <a href="https://github.com/Asthabisht299/KisanSetu" target="_blank">
     <img src="https://img.shields.io/badge/♡_Explore_KisanSetu-C8B6E2?style=for-the-badge&logo=github&logoColor=white" alt="Explore KisanSetu"/>
+  </a>
+  <a href="https://kisan-setu-blush.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Website-E8A0BF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/>
   </a>
 </p>
 
